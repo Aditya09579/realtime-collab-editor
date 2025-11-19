@@ -1,0 +1,20 @@
+{
+"name": "collab-editor-server",
+"version": "1.0.0",
+"description": "Realtime collab editor backend",
+"main": "index.js",
+"type": "commonjs",
+"scripts": {
+"start": "node index.js",
+"dev": "nodemon index.js"
+},
+"dependencies": {
+"express": "^4.19.2",
+"mongoose": "^8.3.1",
+"socket.io": "^4.7.5",
+"dotenv": "^16.4.5"
+},
+"devDependencies": {
+"nodemon": "^3.1.0"
+}
+}
